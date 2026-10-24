@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+# Archivos grandes o que cada quien descarga
+*.gguf
+dev-v1.1.json
+results/squad_tokens.json
+.venv/
