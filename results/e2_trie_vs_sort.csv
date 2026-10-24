@@ -1,0 +1,7 @@
+n,metodo,tiempo_mediana_ms,memoria_pico_mb
+100,trie_dfs,0.78,0.04
+100,sort_lexicografico,0.25,0.51
+1000,trie_dfs,9.18,0.49
+1000,sort_lexicografico,3.97,5.12
+10000,trie_dfs,105.66,5.08
+10000,sort_lexicografico,46.71,51.28
